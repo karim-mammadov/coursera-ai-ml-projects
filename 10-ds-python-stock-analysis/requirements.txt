@@ -1,0 +1,8 @@
+yfinance>=1.0.0
+pandas>=2.0.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+plotly>=5.0.0
+nbformat>=5.9.0
+nbconvert>=7.0.0
+pytest>=8.0.0
